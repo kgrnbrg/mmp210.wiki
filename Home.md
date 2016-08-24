@@ -100,8 +100,8 @@ Intro to p5
 
 ###Week 2: Statements, variables, operators
 
--JavaScript statements, variables and operators
--p5 color, stroke and fill
+-   JavaScript statements, variables and operators
+-   p5 color, stroke and fill
 
 ###Week 3: Logic
 
