@@ -1,13 +1,15 @@
 # Multimedia Programming I
-## MMP210 Fall 2016
+## MMP 210 Fall 2016
 
 ###General 
-Section 1400
-Time: Tuesday 2pm - 5:40pm
-Classroom: Fiterman 706
+* Section 1400
+* Time: Tuesday 2pm - 5:40pm
+* Classroom: Fiterman 706
 
 Professor Kyle Greenberg
-email: kgreenberg at bmcc dot cuny dot edu
+
+Email: kgreenberg at bmcc dot cuny dot edu
+
 Office S622C
 
 
@@ -100,52 +102,51 @@ Intro to p5
 
 ###Week 2: Statements, variables, operators
 
--   JavaScript statements, variables and operators
--   p5 color, stroke and fill
+-    JavaScript: statements, variables and operators
+-    p5 color, stroke and fill
 
 ###Week 3: Logic
 
--JavaScript comparison operators and conditionals
--p5 system variables
+-    JavaScript: comparison operators and conditionals
+-    p5 system variables
 
 ###Week 4: Loops
 
--JavaScript for loops
--p5: drawing with loops
+-    JavaScript: for loops
+-    p5: drawing with loops
 
 ###Week 5: Functions
 
--JavaScript functions
--p5: defining functions
+-    JavaScript functions
+-    p5: defining functions
 
 ###Week 6: Animation
 
--Draw a spaceship
--p5: animation, random, modulo
+-   Draw a spaceship
+-   p5: animation, random, modulo
 
 ###Week 7: Text
 
--p5: text
--p5: push, pop, transform
+-   p5: text
+-   p5: push, pop, transform
 
 ###Week 8: Generating designs
 
--p5: Generating patterns
-
-##Midterm
+-   p5: Generating patterns
+-   Midterm
 
 ###Week 9: Arrays
 
--Arrays
--Midterm workshop
+-   Arrays
+-   Midterm workshop
 
 ###Week 10: Midterm presentations
 
-- Objects
+-   Objects
 
 ###Week 11: Interaction
 
--Interaction
+-   Interaction
 
 Final requirements:
 The final project is making an interactive design
@@ -166,11 +167,11 @@ Choose a new theme to inform design choices, like shape, color and pattern
 
 ###Week 12: Image
 
--Image
+Image
 
 ###Week 13: Libraries
 
--p5.play
+p5.play
 
 ###Week 14: Review
 
