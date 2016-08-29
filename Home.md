@@ -35,21 +35,22 @@ At BMCC, the maximum number of absences is limited to one more hour than the num
 
 Grading is based on successful completion of all assignments, class participation and attendance. Assignments must be handed in on time. Points will be deducted for work that is handed in late. Assignments may not be accepted for grading if they are late.
 
-Teacher evaluation: 10%
-Attendance and participation in the course. Students are expected to take part in in-class exercises, lectures, and peer feedback.
-Assignments: 30%
-Aggregate of in class and homework assignments.
-Midterm: 25%
-Midterm will be presented in Week 8.
-Final: 35%
-Final project will be developed over last 3-4 weeks of semester and due on the last day of class.
-Assignments will be posted on GitHub with URLs submitted via Blackboard. Grades and comments will be posted on Blackboard. 20% credit will be taken off any assignments handed in late.
+* Teacher evaluation: 10%
+  * Attendance and participation in the course. Students are expected to take part in in-class exercises, lectures, and peer feedback.
+* Assignments: 30%
+  * Aggregate of in class and homework assignments.
+* Midterm: 25%
+ * Midterm will be presented in Week 8.
+* Final: 35%
+ * Final project will be developed over last 3-4 weeks of semester and due on the last day of class.
+* Assignments will be posted on GitHub with URLs submitted via Blackboard. Grades and comments will be posted on Blackboard. 20% credit will be taken off any assignments handed in late.
 
 ###Software
 
 * Text Editors: Brackets
 * Browser: Chrome
 * GitHub
+* [P5] (https://p5js.org/download/)
 
 ###Textbook 
 There is no official textbook for this class. Students interested in text book resources may explore these options:
