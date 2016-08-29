@@ -47,18 +47,13 @@ Assignments will be posted on GitHub with URLs submitted via Blackboard. Grades 
 
 ###Software
 
-Text Editors: Sublime or Brackets
-Browser: Chrome
-GitHub
-Resources
+* Text Editors: Sublime or Brackets
+* Browser: Chrome
+* GitHub
 
-Tutorials and readings will be posted on weekly class notes.
-
+###Textbook 
 There is no official textbook for this class. Students interested in text book resources may explore these options:
 
-[JavaScript & jQuery](http://javascriptbook.com/)
-[Eloquent JavaScript](http://eloquentjavascript.net/)
-[JavaScript Best Practices](https://www.thinkful.com/learn/javascript-best-practices-1/)
 
 ###Computer Labs
 
@@ -102,51 +97,50 @@ Intro to p5
 
 ###Week 2: Statements, variables, operators
 
--    JavaScript: statements, variables and operators
--    p5 color, stroke and fill
+JavaScript statements, variables and operators
+p5 color, stroke and fill
 
 ###Week 3: Logic
 
--    JavaScript: comparison operators and conditionals
--    p5 system variables
+JavaScript comparison operators and conditionals
+p5 system variables
 
 ###Week 4: Loops
 
--    JavaScript: for loops
--    p5: drawing with loops
+JavaScript for loops
+p5: drawing with loops
 
 ###Week 5: Functions
 
--    JavaScript functions
--    p5: defining functions
+JavaScript functions
+p5: defining functions
 
 ###Week 6: Animation
 
--   Draw a spaceship
--   p5: animation, random, modulo
+Draw a spaceship
+p5: animation, random, modulo
 
 ###Week 7: Text
 
--   p5: text
--   p5: push, pop, transform
+p5: text
+p5: push, pop, transform
 
 ###Week 8: Generating designs
 
--   p5: Generating patterns
--   Midterm
+p5: Generating patterns
+Midterm
 
 ###Week 9: Arrays
 
--   Arrays
--   Midterm workshop
+Arrays
+Midterm workshop
 
 ###Week 10: Midterm presentations
 
--   Objects
-
+Objects
 ###Week 11: Interaction
 
--   Interaction
+Interaction
 
 Final requirements:
 The final project is making an interactive design
@@ -176,3 +170,34 @@ p5.play
 ###Week 14: Review
 
 ###Week 15: Final presentations
+
+
+## Tools
+* [p5.js](http://p5js.org)
+* [p5.js on GitHub](https://github.com/processing/p5.js)
+* [p5.js CDN](http://cdnjs.com/libraries/p5.js)
+* [Node](http://nodejs.org/)
+* [RitaJS](https://github.com/dhowe/RiTaJS)
+
+## JS reference books
+* [JavaScript: The Definitive Guide](http://shop.oreilly.com/product/9780596000486.do)
+* [Eloquent JavaScript](http://eloquentjavascript.net/contents.html), Marijn Haverbeke
+* [Beginning JavaScript](http://www.amazon.com/Beginning-JavaScript-Paul-Wilton/dp/0470525932), Paul Wilton and Jeremy McPeak
+* [JavaScript & jQuery](http://javascriptbook.com/)
+
+
+## Learning / Intro
+* [CodeAcademy: JavaScript](http://www.codecademy.com/tracks/javascript)
+* [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
+* [JavaScript the right way](http://www.jstherightway.org/)
+* [Code School](https://www.codeschool.com/paths/javascript)
+* [JavaScript garden](http://bonsaiden.github.io/JavaScript-Garden/)
+* [A re-introduction to JS by Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
+* [JavaScript 101 from JQuery](https://learn.jquery.com/javascript-101/)
+
+## Tools
+* Checking code: [JSLint](http://www.jslint.com/) / [JSHint](http://www.jshint.com)
+* Browser debugging: Chrome Developer Tools ([tutorial](https://developer.chrome.com/extensions/tut_debugging)) / Firebug ([tutorial](http://www.developerfusion.com/article/139949/debugging-javascript-with-firebug/))
+* Mobile debugging [jsconsole.com](http://jsconsole.com)
+* Sharing code snippets (useful for asking questions): [gist.github.com](http://gist.github.com)
+
