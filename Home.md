@@ -87,60 +87,85 @@ For MMP and MMA tutoring, please visit BMCC's tutoring schedule.
 
 ###Week 1: Intro to JavaScript, p5.js
 
-HTML5
-JavaScript
-p5.js
-HTML/CSS/JavaScript
-Cartesian coordinates and screen coordinates
-HTML / CSS Review notes
-Intro to p5
+* HTML5
+* JavaScript
+* p5.js
+* HTML/CSS/JavaScript
+* Cartesian coordinates and screen coordinates
+
+<b>Homework</b>
+
+* Create a self portrait of yourself using html elements. It should include: 
+   *  Image
+   *  Stylesheet
+   *  Text
+   *  Bonus points Menu & Audio
+* Watch these Daniel Shiffman Coding Rainbow
+   * [What is HTML?](https://youtu.be/URSH0QpxKo8)
+   * [Creating HTML Elements with Javascript](https://youtu.be/lAtoaRz78I4)
+   * [What is p5](https://youtu.be/8j0UDiN7my4)
+   * [Basics of Drawing](https://youtu.be/D1ELEeIs0j8)
 
 ###Week 2: Statements, variables, operators
 
-JavaScript statements, variables and operators
-p5 color, stroke and fill
+* JavaScript statements, variables and operators
+* p5 color, stroke and fill
 
 ###Week 3: Logic
 
-JavaScript comparison operators and conditionals
-p5 system variables
+* JavaScript comparison operators and conditionals
+* p5 system variables
 
 ###Week 4: Loops
 
-JavaScript for loops
-p5: drawing with loops
+* JavaScript for loops
+* p5: drawing with loops
 
 ###Week 5: Functions
 
-JavaScript functions
-p5: defining functions
+* JavaScript functions
+* p5: defining functions
 
 ###Week 6: Animation
 
-Draw a spaceship
-p5: animation, random, modulo
+* Draw a spaceship
+* p5: animation, random, modulo
 
 ###Week 7: Text
 
-p5: text
-p5: push, pop, transform
+* p5: text
+* p5: push, pop, transform
 
 ###Week 8: Generating designs
 
-p5: Generating patterns
-Midterm
+* p5: Generating patterns
+* Midterm
 
 ###Week 9: Arrays
 
-Arrays
-Midterm workshop
+* Arrays
+* Midterm workshop
 
 ###Week 10: Midterm presentations
 
-Objects
+* Objects
+
 ###Week 11: Interaction
 
-Interaction
+* Interaction
+
+###Week 12: Image
+
+* Image
+
+###Week 13: Libraries
+
+* p5.play
+* API
+
+###Week 14: Review
+
+###Week 15: Final presentations
 
 Final requirements:
 The final project is making an interactive design
@@ -158,18 +183,6 @@ Choose a new theme to inform design choices, like shape, color and pattern
  * image
 * User input can be mouse, keyboard, HTML elements, or a combination 
 * [p5 examples for inspiration](https://p5js.org/gallery/)
-
-###Week 12: Image
-
-Image
-
-###Week 13: Libraries
-
-p5.play
-
-###Week 14: Review
-
-###Week 15: Final presentations
 
 
 ## Tools
