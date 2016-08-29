@@ -90,6 +90,7 @@ For MMP and MMA tutoring, please visit BMCC's tutoring schedule.
 ##Schedule
 
 ###Week 1: Intro to JavaScript, p5.js
+<b> In-Class </b>
 
 * HTML5
 * JavaScript
@@ -99,8 +100,7 @@ For MMP and MMA tutoring, please visit BMCC's tutoring schedule.
 
 <b>Homework</b>
 
-* Create a Github account
-  * <b>Don't </b> forget your password  
+* Send me an email (kyle.greenberg@nyu.edu) so I can invite you to the [slack channel](mmp2f2016.slack.com)
 * Create a self portrait of yourself using html elements. It should include: 
    *  Image
    *  Stylesheet
