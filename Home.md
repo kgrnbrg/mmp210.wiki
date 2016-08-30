@@ -94,25 +94,26 @@ For MMP and MMA tutoring, please visit BMCC's tutoring schedule.
 <b> In-Class </b>
 
 * HTML5
-* JavaScript
-* p5.js
 * HTML/CSS/JavaScript
+* p5.js
 * Cartesian coordinates and screen coordinates
 
 <b>Homework</b>
 
 * Send me an email (kyle.greenberg@nyu.edu) so I can invite you to the [slack channel](mmp2f2016.slack.com)
-* Create a self portrait of yourself using html & css elements. It should include: 
+* Create a self portrait of yourself using html elements. It should include: 
    *  Image
    *  Stylesheet
    *  Text
-   *  Bonus points Menu and or P5
+   *  Bonus points Menu & p5
 * Watch these Daniel Shiffman Coding Rainbow
    * [What is HTML?](https://youtu.be/URSH0QpxKo8)
    * [Creating HTML Elements with Javascript](https://youtu.be/lAtoaRz78I4)
    * [What is p5](https://youtu.be/8j0UDiN7my4)
    * [Basics of Drawing](https://youtu.be/D1ELEeIs0j8)
 
+* For Reference [W3 School](http://www.w3schools.com/html/html_basic.asp), [HTML breakdown](https://owenroberts.github.io/mmp210/week1/index.html), [P5 breakdown](https://owenroberts.github.io/mmp210/week1/p5.html)
+* 
 ###Week 2: Statements, variables, operators
 
 * JavaScript statements, variables and operators
