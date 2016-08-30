@@ -102,7 +102,7 @@ For MMP and MMA tutoring, please visit BMCC's tutoring schedule.
 <b>Homework</b>
 
 * Send me an email (kyle.greenberg@nyu.edu) so I can invite you to the [slack channel](mmp2f2016.slack.com)
-* Create a self portrait of yourself using html elements. It should include: 
+* Create a self portrait of yourself using html & css elements. It should include: 
    *  Image
    *  Stylesheet
    *  Text
