@@ -106,7 +106,7 @@ For MMP and MMA tutoring, please visit BMCC's tutoring schedule.
    *  Image
    *  Stylesheet
    *  Text
-   *  Bonus points Menu & Audio
+   *  Bonus points Menu and or P5
 * Watch these Daniel Shiffman Coding Rainbow
    * [What is HTML?](https://youtu.be/URSH0QpxKo8)
    * [Creating HTML Elements with Javascript](https://youtu.be/lAtoaRz78I4)
