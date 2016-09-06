@@ -113,12 +113,36 @@ For MMP and MMA tutoring, please visit BMCC's tutoring schedule.
    * [Basics of Drawing](https://youtu.be/D1ELEeIs0j8)
 
 * For Reference [W3 School](http://www.w3schools.com/html/html_basic.asp), [HTML breakdown](https://owenroberts.github.io/mmp210/week1/index.html), [P5 breakdown](https://owenroberts.github.io/mmp210/week1/p5.html)
-* 
+
 ###Week 2: Statements, variables, operators
 
 * JavaScript statements, variables and operators
 * p5 color, stroke and fill
 
+<b>Homework</b>
+Assignment 2
+
+* Read from Javascript & JQuery Chapter 2 (Basic Javascript Instructions
+
+* Watch Shiffman on [Color](https://www.youtube.com/watch?v=9mucjcrhFcM&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=3)
+
+* Using p5, create a design that uses variables as the arguments for the drawing functions.
+*  Drawing functions include fill(), stroke(), rect(), line(), ellipse(), triangle() etc...
+  * fill(0); // NOT VALID
+  * var c = color(255,0,255);
+fill ( c ); // VALID
+
+<b>There should be at least 5 colors and 5 shapes.</b>
+
+
+<b>Other</b>
+
+Feeling iffy about your HTML + CSS? 
+
+* [Do this lesson](https://www.codecademy.com/courses/web-beginner-en-HZA3b/0/1?curriculum_id=50579fb998b470000202dc8b)
+
+* [Get the ball rollin on Javascript] (https://www.codecademy.com/courses/getting-started-v2/0/1)
+*  
 ###Week 3: Logic
 
 * JavaScript comparison operators and conditionals
