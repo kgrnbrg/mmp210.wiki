@@ -1,4 +1,4 @@
-# Multimedia Programming I
+# Multimedia Programming 
 ## MMP 210 Fall 2016
 
 ###General 
@@ -126,13 +126,20 @@ Assignment 2
 
 * Watch Shiffman on [Color](https://www.youtube.com/watch?v=9mucjcrhFcM&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=3)
 
-* Using p5, create a design that uses variables as the arguments for the drawing functions.
-  *  Drawing functions include fill(), stroke(), rect(), line(), ellipse(), triangle() etc...
-       * fill(0); // NOT VALID
-       * var c = color(255,0,255);
-fill ( c ); // VALID
+* Code Part 1
+   * Using p5, create a design that uses variables as the arguments for the drawing functions.
+     *  Drawing functions include fill(), stroke(), rect(), line(), ellipse(), triangle() etc...
+          * fill(0); // NOT VALID
+          * var c = color(255,0,255);
+          * fill ( c ); // VALID
+   * There should be at least 5 colors and 5 shapes
 
-<b>There should be at least 5 colors and 5 shapes.</b>
+* Code Part 2
+ * Using JavaScript, make an HTML page with 
+     *  at least 2 variables
+     * 1 arithmetic operator 
+     * 1 string concatenation
+
 
 
 <b>Other</b>
@@ -142,7 +149,7 @@ Feeling iffy about your HTML + CSS?
 * [Do this lesson](https://www.codecademy.com/courses/web-beginner-en-HZA3b/0/1?curriculum_id=50579fb998b470000202dc8b)
 
 * [Get the ball rollin on Javascript] (https://www.codecademy.com/courses/getting-started-v2/0/1)
-*  
+  
 ###Week 3: Logic
 
 * JavaScript comparison operators and conditionals
