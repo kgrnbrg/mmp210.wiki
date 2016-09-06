@@ -127,9 +127,9 @@ Assignment 2
 * Watch Shiffman on [Color](https://www.youtube.com/watch?v=9mucjcrhFcM&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=3)
 
 * Using p5, create a design that uses variables as the arguments for the drawing functions.
-*  Drawing functions include fill(), stroke(), rect(), line(), ellipse(), triangle() etc...
-  * fill(0); // NOT VALID
-  * var c = color(255,0,255);
+  *  Drawing functions include fill(), stroke(), rect(), line(), ellipse(), triangle() etc...
+       * fill(0); // NOT VALID
+       * var c = color(255,0,255);
 fill ( c ); // VALID
 
 <b>There should be at least 5 colors and 5 shapes.</b>
