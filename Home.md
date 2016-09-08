@@ -135,10 +135,10 @@ Assignment 2
    * There should be at least 5 colors and 5 shapes
 
 * Code Part 2
- * Using JavaScript, make an HTML page with 
+ * Using JavaScript, try to create
      *  at least 2 variables
-     * 1 arithmetic operator 
-     * 1 string concatenation
+     *  1 arithmetic operator 
+     *  1 string concatenation
 
 
 
