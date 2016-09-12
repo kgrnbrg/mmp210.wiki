@@ -1,4 +1,4 @@
-# Multimedia Programming 
+# Multimedia Programming I
 ## MMP 210 Fall 2016
 
 ###General 
@@ -135,10 +135,10 @@ Assignment 2
    * There should be at least 5 colors and 5 shapes
 
 * Code Part 2
- * Using JavaScript, try to create
+ * Using JavaScript, make an HTML page with 
      *  at least 2 variables
-     *  1 arithmetic operator 
-     *  1 string concatenation
+     * 1 arithmetic operator 
+     * 1 string concatenation
 
 
 
@@ -152,8 +152,21 @@ Feeling iffy about your HTML + CSS?
   
 ###Week 3: Logic
 
-* JavaScript comparison operators and conditionals
-* p5 system variables
+To make your life easier we are going to start using this [p5 web editor](https://alpha.editor.p5js.org/)
+Create an account and save your code examples and homework there.
+
+####In Class
+
+* [JavaScript comparison operators and conditionals](https://owenroberts.github.io/mmp210/week3/index.html)
+* [p5 system variables](https://owenroberts.github.io/mmp210/week3/p5.html)
+* [Color and Shapes Quiz!](https://itpnyu.github.io/ICM-Quizzes/week1-drawing/)
+
+####Homework
+
+* Create a design that uses system variables to change the color of the shapes being drawn
+* The color should change over time or space
+* Time can be measured with [frameCount](https://p5js.org/reference/#/p5/frameCount)
+* Space is measured with [mouseX](https://p5js.org/reference/#/p5/mouseX), [mouseY](https://p5js.org/reference/#/p5/mouseY), width and height.
 
 ###Week 4: Loops
 
