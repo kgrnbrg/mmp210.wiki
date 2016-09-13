@@ -163,10 +163,28 @@ Create an account and save your code examples and homework there.
 
 ####Homework
 
-* Create a design that uses system variables to change the color of the shapes being drawn
+* Create a design that uses system variables to change the color or size of the shapes being drawn
 * The color should change over time or space
 * Time can be measured with [frameCount](https://p5js.org/reference/#/p5/frameCount)
 * Space is measured with [mouseX](https://p5js.org/reference/#/p5/mouseX), [mouseY](https://p5js.org/reference/#/p5/mouseY), width and height.
+* Shiffman 
+ * [Variables/MouseX&Y](https://www.youtube.com/watch?v=RnS0YNuLfQQ&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=5)
+ * [Make Variables](https://www.youtube.com/watch?v=Bn_B3T_Vbxs&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=6)
+ * [Objects](https://www.youtube.com/watch?v=-e5h4IGKZRY&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=7)
+ * [Random](https://www.youtube.com/watch?v=nfmV2kuQKwA&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=9)
+ * [Map](https://www.youtube.com/watch?v=nicMAoW6u1g&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=8)
+
+
+####For your consideration
+[Rune Madsen - Programming Design Systems](https://programmingdesignsystems.com/shape/basic-shapes/)
+
+[Geometric Abstraction](https://www.google.com/culturalinstitute/beta/u/0/entity/%2Fm%2F05bw0l)
+
+[Interaction of Color](https://www.amazon.com/Interaction-Color-50th-Anniversary-Edition/dp/0300179359/ref=pd_sim_14_2?ie=UTF8&dpID=41wes0uTbYL&dpSrc=sims&preST=_AC_UL160_SR101%2C160_&refRID=072WSN6TN47ES08WK48V)
+
+[Getting Started with p5.js: Making Interactive Graphics in JavaScript and Processing](Getting Started with p5.js: Making Interactive Graphics in JavaScript and Processing)
+
+[Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf)
 
 ###Week 4: Loops
 
