@@ -8,7 +8,7 @@
 
 Professor Kyle Greenberg
 
-Email: kgreenberg at bmcc dot cuny dot edu
+Email: kyle dot greenberg at nyu dot edu
 
 Office S622C
 
@@ -188,8 +188,25 @@ Create an account and save your code examples and homework there.
 
 ###Week 4: Loops
 
-* JavaScript for loops
-* p5: drawing with loops
+#####Review Quizzes
+* [Variables Quiz](https://docs.google.com/document/d/1Fs4Qyw1nEODZNFG3pJhh05KMQ-U3WCUjVPhPz5bZIk0/edit?usp=sharing)
+* [Condtionals Quiz](https://docs.google.com/document/d/1pOLkbRqh6A_7-v5zd2R2KpjwvRdFYL2XyPcqvg4w7BA/edit?usp=sharing)
+
+#####Slides
+
+* [JavaScript for loops](https://owenroberts.github.io/mmp210/week4/index.html)
+* [p5: drawing with loops](owenroberts.github.io/mmp210/week4/p5.html)
+* [CodeAcademy For Loops](https://www.codecademy.com/courses/javascript-beginner-en-NhsaT/0/1)
+
+#####Homework
+
+* Draw the a grid of windows like the front of a city building.
+  * Each window should be at least 5 shapes.
+  * Use your apartment building or [Windows of New York ](http://windowsofnewyork.com/)for inspiration.
+* Watch these videos
+  * [while and for video tutorial](https://www.youtube.com/watch?v=cnRD9o6odjk&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=14)
+  * [nested loops video tutorial](https://www.youtube.com/watch?v=1c1_TMdf8b8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=15)
+
 
 ###Week 5: Functions
 
