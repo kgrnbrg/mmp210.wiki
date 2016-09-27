@@ -209,9 +209,34 @@ Create an account and save your code examples and homework there.
 
 
 ###Week 5: Functions
+**Class Slides**
 
-* JavaScript functions
-* p5: defining functions
+* [JavaScript functions](https://owenroberts.github.io/mmp210/week5/)
+* [p5: defining functions](https://owenroberts.github.io/mmp210/week5/p5.html)
+
+**In-Class Quiz**
+
+*	[Conditionals and Loops Review](https://itpnyu.github.io/ICM-Quizzes/week3-conditionals-loops/)
+
+**Homework**
+
+* Rewrite your window drawing as a defined function.
+* Use it to draw at least two windows with different origin and size.
+* Upload to your server and submit URL via Blackboard.
+* Watch Shiffman
+	* [Functions Inside of Objects](https://www.youtube.com/watch?v=QoFWCPVpWUE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=19)
+	* [Function Basics](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=16)
+	* [Function Parameters and Arguments](https://www.youtube.com/watch?v=zkc417YapfE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=17)
+	* [Functions and Returns](https://www.youtube.com/watch?v=qRnUBiTJ66Y&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=18)
+
+**More Review**
+
+* [CodeAcademy: Function](https://www.codecademy.com/courses/functions-in-javascript-2-0/0/1)
+
+**For your consideration**
+
+* [The Work of Art in the Age of
+Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_benjamin-work%20of%20art%20in%20the%20age%20of%20mechanical%20reproduction.pdf)
 
 ###Week 6: Animation
 
