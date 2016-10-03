@@ -222,7 +222,6 @@ Create an account and save your code examples and homework there.
 
 * Rewrite your window drawing as a defined function.
 * Use it to draw at least two windows with different origin and size.
-* Upload to your server and submit URL via Blackboard.
 * Watch Shiffman
 	* [Functions Inside of Objects](https://www.youtube.com/watch?v=QoFWCPVpWUE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=19)
 	* [Function Basics](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=16)
