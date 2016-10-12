@@ -195,7 +195,7 @@ Create an account and save your code examples and homework there.
 #####Slides
 
 * [JavaScript for loops](https://owenroberts.github.io/mmp210/week4/index.html)
-* [p5: drawing with loops](owenroberts.github.io/mmp210/week4/p5.html)
+* [p5: drawing with loops](https://owenroberts.github.io/mmp210/week4/p5.html)
 * [CodeAcademy For Loops](https://www.codecademy.com/courses/javascript-beginner-en-NhsaT/0/1)
 
 #####Homework
