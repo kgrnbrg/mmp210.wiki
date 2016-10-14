@@ -241,8 +241,12 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 ###Week 6: Animation
 **Class Slides**
 
-* Draw a spaceship
-* p5: animation, random, modulo
+* [p5: animation, random, modulo](https://owenroberts.github.io/mmp210/week6/)
+
+**Examples**
+
+* [Draw a spaceship](http://alpha.editor.p5js.org/projects/Bk6i8q00)
+* [Animation](http://alpha.editor.p5js.org/projects/rkHgDcAR)
 
 **In-Class Quiz**
  
