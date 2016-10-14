@@ -245,8 +245,8 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 * p5: animation, random, modulo
 
 **In-Class Quiz**
-
-*
+ 
+* [Functions Quiz](https://itpnyu.github.io/ICM-Quizzes/week4-functions/)
 
 **Homework**
 
@@ -264,22 +264,29 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 
 * [p5: text](https://owenroberts.github.io/mmp210/week7/index.html)
 * [p5: push, pop, transform](https://owenroberts.github.io/mmp210/week7/transform.html)
+* [Thea] Hosting your work online 
 
 **In Class Quiz**
 
+* [Objects Quiz](https://itpnyu.github.io/ICM-Quizzes/week5-objects-arrays/)
+
 **Homework**
 
-###Week 8: Generating designs
+* Work on your midterms!
+* Make an animated logo with your name 
+  * Should use text and other shapes
+* Send progress report on midterm to Kyle
 
-* p5: Generating patterns
-* Midterm
+###Week 8: Generating designs  | | Midterms due!
+
+* [p5: Generating patterns](https://owenroberts.github.io/mmp210/week8/)
+* Midterm presentations!
 
 ###Week 9: Arrays
 
 * Arrays
-* Midterm workshop
 
-###Week 10: Midterm presentations
+###Week 10: Objects
 
 * Objects
 
@@ -299,7 +306,7 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 ###Week 14: Review
 
 ###Week 15: Final presentations
-
+<!--
 Final requirements:
 The final project is making an interactive design
 Choose a new theme to inform design choices, like shape, color and pattern
@@ -317,7 +324,7 @@ Choose a new theme to inform design choices, like shape, color and pattern
 * User input can be mouse, keyboard, HTML elements, or a combination 
 * [p5 examples for inspiration](https://p5js.org/gallery/)
 
-
+-->
 ## Tools
 * [p5.js](http://p5js.org)
 * [p5.js on GitHub](https://github.com/processing/p5.js)
