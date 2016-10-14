@@ -195,7 +195,7 @@ Create an account and save your code examples and homework there.
 #####Slides
 
 * [JavaScript for loops](https://owenroberts.github.io/mmp210/week4/index.html)
-* [p5: drawing with loops](https://owenroberts.github.io/mmp210/week4/p5.html)
+* [p5: drawing with loops](owenroberts.github.io/mmp210/week4/p5.html)
 * [CodeAcademy For Loops](https://www.codecademy.com/courses/javascript-beginner-en-NhsaT/0/1)
 
 #####Homework
@@ -222,6 +222,7 @@ Create an account and save your code examples and homework there.
 
 * Rewrite your window drawing as a defined function.
 * Use it to draw at least two windows with different origin and size.
+* Upload to your server and submit URL via Blackboard.
 * Watch Shiffman
 	* [Functions Inside of Objects](https://www.youtube.com/watch?v=QoFWCPVpWUE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=19)
 	* [Function Basics](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=16)
@@ -238,14 +239,35 @@ Create an account and save your code examples and homework there.
 Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_benjamin-work%20of%20art%20in%20the%20age%20of%20mechanical%20reproduction.pdf)
 
 ###Week 6: Animation
+**Class Slides**
 
 * Draw a spaceship
 * p5: animation, random, modulo
 
+**In-Class Quiz**
+
+*
+
+**Homework**
+
+* Write a spaceship function (if you don't like spaceships, make a car, or a animal, or anything else that moves)
+* Animate the spaceship in space and color
+* Message Kyle on Slack the topic you will be focusing on for the midterm 
+
+**Midterm**
+
+* [Midterm assignment](https://docs.google.com/document/d/1xG13ezYEQdYGaoLMNlS7onHIkPfWiq-KcZ1fMjkf02I/edit?usp=sharing)
+
 ###Week 7: Text
 
-* p5: text
-* p5: push, pop, transform
+**Class Slides**
+
+* [p5: text](https://owenroberts.github.io/mmp210/week7/index.html)
+* [p5: push, pop, transform](https://owenroberts.github.io/mmp210/week7/transform.html)
+
+**In Class Quiz**
+
+**Homework**
 
 ###Week 8: Generating designs
 
