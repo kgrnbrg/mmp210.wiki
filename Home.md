@@ -284,8 +284,15 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 ###Week 8: Generating designs  
 
 * [p5: Generating patterns](https://owenroberts.github.io/mmp210/week8/)
+* [Thea] Embedding P5 into HTML
 * Work on Midterms!
 * Send progress report on midterm to Kyle
+
+**For your consideration**
+
+*	[Generative landscapes](https://generativelandscapes.wordpress.com/2014/08/15/complex-pattern-from-simple-arcs-example-3-6/)
+*  [Grids: Generative pattern design](http://nicholas-taylor.com/Grids)
+*  [Libs Elliott: Generated quilt design](http://themakersnation.com/maker-spotlight-libs-elliott/)
 
 ###Week 9: Arrays || Midterms due
 
