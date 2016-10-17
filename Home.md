@@ -270,10 +270,6 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 * [p5: push, pop, transform](https://owenroberts.github.io/mmp210/week7/transform.html)
 * [Thea] Hosting your work online 
 
-**In Class Quiz**
-
-* [Objects Quiz](https://itpnyu.github.io/ICM-Quizzes/week5-objects-arrays/)
-
 **Homework**
 
 * Work on your midterms!
