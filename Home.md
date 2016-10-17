@@ -281,12 +281,13 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
   * Should use text and other shapes
 * Send progress report on midterm to Kyle
 
-###Week 8: Generating designs  | | Midterms due!
+###Week 8: Generating designs  
 
 * [p5: Generating patterns](https://owenroberts.github.io/mmp210/week8/)
-* Midterm presentations!
+* Work on Midterms!
+* Send progress report on midterm to Kyle
 
-###Week 9: Arrays
+###Week 9: Arrays || Midterms due
 
 * Arrays
 
