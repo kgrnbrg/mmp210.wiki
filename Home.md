@@ -285,8 +285,9 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 * Send progress report on midterm to Kyle
 
 **For your consideration**
-
-*	[Generative landscapes](https://generativelandscapes.wordpress.com/2014/08/15/complex-pattern-from-simple-arcs-example-3-6/)
+*  [Concept review: objects](http://coursescript.com/notes/interactivecomputing/objects/)
+*  [Concept review: animation](http://coursescript.com/notes/interactivecomputing/animation/)
+*  [Generative landscapes](https://generativelandscapes.wordpress.com/2014/08/15/complex-pattern-from-simple-arcs-example-3-6/)
 *  [Grids: Generative pattern design](http://nicholas-taylor.com/Grids)
 *  [Libs Elliott: Generated quilt design](http://themakersnation.com/maker-spotlight-libs-elliott/)
 
