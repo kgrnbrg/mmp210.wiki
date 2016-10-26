@@ -291,7 +291,9 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 *  [Grids: Generative pattern design](http://nicholas-taylor.com/Grids)
 *  [Libs Elliott: Generated quilt design](http://themakersnation.com/maker-spotlight-libs-elliott/)
 
-###Week 9: Arrays || Midterms due
+###Week 8.5 Middterm workshop
+
+###Week 9: Arrays || Midterms due [November 8th]
 
 * Arrays
 
