@@ -302,7 +302,7 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 
 * Present Midterms
   * Every student will have 5 minutes to present and 2-3 minutes for feedback.
-  * Grading Rubric 	
+  * [Grading Rubric](https://docs.google.com/document/d/1s-KK1thZbA2bHde_S-hDn1DQXnL0MIzVgbIcvCVPEgc/edit?usp=sharing)	
 
 * [Arrays](https://owenroberts.github.io/mmp210/week9/)
 * Examples
@@ -311,7 +311,7 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
   * [So many balls](https://www.youtube.com/watch?v=VIQoUghHSxU&index=20&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Let's talk about spaceships](http://alpha.editor.p5js.org/projects/rJfbsQAxl)
 
- **Videos**
+**Videos**
  
  * [Shiffman talks about arrays 6.1 - 6.3](https://www.youtube.com/watch?v=EyG_2AdHlzY&index=24&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 
