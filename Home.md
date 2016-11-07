@@ -17,10 +17,6 @@ Office Hours
 Tuesdays 1pm-2pm ||
 Thursdays 4pm-5pm
 
-Course site: http://github.com/kgrnbrg/mmp210/
-Notes: http://kgrnbrg.github.io/mmp210/
-Examples (1400): 
-
 ###Course Description
 
 This course introduces the basic concepts of programming for multimedia. Students will learn the principles of object oriented programming and how to create scripts for the manipulation of video, graphics, and text to construct a complete multimedia presentation.
