@@ -285,6 +285,7 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 * Send progress report on midterm to Kyle
 
 **For your consideration**
+
 *  [Concept review: objects](http://coursescript.com/notes/interactivecomputing/objects/)
 *  [Concept review: animation](http://coursescript.com/notes/interactivecomputing/animation/)
 *  [Generative landscapes](https://generativelandscapes.wordpress.com/2014/08/15/complex-pattern-from-simple-arcs-example-3-6/)
@@ -297,7 +298,32 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 
 ###Week 9: Arrays || Midterms due [November 8th]
 
-* Arrays
+**Class agenda**
+
+* Present Midterms
+  * Every student will have 5 minutes to present and 2-3 minutes for feedback.
+  * Grading Rubric 	
+
+* [Arrays](https://owenroberts.github.io/mmp210/week9/)
+* Examples
+  * [Zoog!!!](http://alpha.editor.p5js.org/projects/Syy1qQAxl)
+  * [Buttons](http://alpha.editor.p5js.org/projects/Hk2-5XRlg)
+  * [So many balls](https://www.youtube.com/watch?v=VIQoUghHSxU&index=20&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+  * [Let's talk about spaceships](http://alpha.editor.p5js.org/projects/rJfbsQAxl)
+
+ **Videos**
+ 
+ * [Shiffman talks about arrays 6.1 - 6.3](https://www.youtube.com/watch?v=EyG_2AdHlzY&index=24&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+
+**Read**
+
+ * [Data Structures: Objects and Arrays](http://eloquentjavascript.net/04_data.html#annotations:7494783)
+ * [More explaination](http://javascript.info/tutorial/array)
+
+**Homework** 
+
+ * Final deadline to catch up on homework or you are receiving a 0 on it instead of a passing grade.
+ * Write a p5 sketch that uses arrays and draws an object many many times using ARRAYS! 
 
 ###Week 10: Objects
 
