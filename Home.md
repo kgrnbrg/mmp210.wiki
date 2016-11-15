@@ -352,6 +352,7 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 **Extra Credit**
 
 * [Do this quiz](https://itpnyu.github.io/ICM-Quizzes/week5-objects-arrays/)
+
 **Expect**
 
 * Midterm feedback this week
