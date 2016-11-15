@@ -17,6 +17,10 @@ Office Hours
 Tuesdays 1pm-2pm ||
 Thursdays 4pm-5pm
 
+Course site: http://github.com/kgrnbrg/mmp210/
+Notes: http://kgrnbrg.github.io/mmp210/
+Examples (1400): 
+
 ###Course Description
 
 This course introduces the basic concepts of programming for multimedia. Students will learn the principles of object oriented programming and how to create scripts for the manipulation of video, graphics, and text to construct a complete multimedia presentation.
@@ -322,8 +326,35 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
  * Write a p5 sketch that uses arrays and draws an object many many times using ARRAYS! 
 
 ###Week 10: Objects
+**Slides**
 
-* Objects
+* [Objects](https://owenroberts.github.io/mmp210/week10/)
+
+**Example** 
+
+* [Spaceship OBJ](http://alpha.editor.p5js.org/projects/HJ-9RFDZe)
+
+**Read**
+
+* [Code formatting](http://javascript.crockford.com/code.html)
+* [Working with objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]
+* [The secret life of objects]
+
+**Watch DShiff**
+
+* [What is a Javascript object?](https://www.youtube.com/watch?v=-e5h4IGKZRY)
+* [6.3-6.11 OBJECTS OBJECTS OBJECTS](https://www.youtube.com/watch?v=pGkSHeEZLMU&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=22)
+
+**Homework**
+
+* Draw an object of a face that reflects how you are feeling this week and use arrays to draw that face over and over again.
+
+**Extra Credit**
+
+* [Do this quiz](https://itpnyu.github.io/ICM-Quizzes/week5-objects-arrays/)
+**Expect**
+
+* Midterm feedback this week
 
 ###Week 11: Interaction
 
@@ -337,6 +368,7 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 
 * p5.play
 * API
+* Audio
 
 ###Week 14: Review
 
