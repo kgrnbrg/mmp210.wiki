@@ -337,8 +337,8 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 **Read**
 
 * [Code formatting](http://javascript.crockford.com/code.html)
-* [Working with objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]
-* [The secret life of objects]
+* [Working with objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects)
+* [The secret life of objects](http://eloquentjavascript.net/06_object.html)
 
 **Watch DShiff**
 
@@ -359,7 +359,34 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 
 ###Week 11: Interaction
 
-* Interaction
+**Class Slides**
+
+* [Interaction](https://owenroberts.github.io/mmp210/week11/)
+* [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+
+**DShiff Videos**
+
+* [Watch all of these videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+
+**Dom Quiz**
+
+* [Manipulating the Dom quiz](https://itpnyu.github.io/ICM-Quizzes/week7-dom/
+), do you have what it takes?!
+
+**References**
+
+*	[CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
+*  [p5 Dom Library](http://p5js.org/reference/#/libraries/p5.dom)
+*  [HTML Reference](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS#css)
+
+**Homework**
+
+* Create a webpage that extends beyond the canvas, using p5.dom.js. Make sure it is included in your sketch or nothing will work!
+* Some questions to consider
+   * Do you write HTML elements into index.html?
+   * Do you "generate" HTML elements with code in p5?
+   * Do you write CSS styles into index.html or style.css?
+   * Do you apply styles in code with the style() function?
 
 ###Week 12: Image
 
