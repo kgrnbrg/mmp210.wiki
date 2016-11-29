@@ -396,6 +396,8 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 
 * [Enabling WebGL](http://superuser.com/questions/836832/how-can-i-enable-webgl-in-my-browser)
 
+*[keyCode](http://help.adobe.com/en_US/AS2LCR/Flash_10.0/help.html?content=00000520.html)
+
 **DShiff Videos**
 
 * [This playlist about video and pixels](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
