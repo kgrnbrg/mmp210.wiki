@@ -390,7 +390,23 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 
 ###Week 12: Image
 
-* Image
+**Slides**
+
+* [Image](https://owenroberts.github.io/mmp210/week12/)
+
+**DShiff Videos**
+
+* [This playlist about video and pixels](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+
+**The Final**
+
+* [The Assignment](https://docs.google.com/document/d/1kdbVd-e67oAYzdS4HB6xaMQDLrkAVLutrLdHWaCfyDA/edit?usp=sharing)
+
+**InClass Exercise/Homework**
+
+* Based off of the material from today's slides what can you do with this [image](https://slack-files.com/T25CKG61H-F37TR8AJW-86b19101af) or [video](https://slack-files.com/T25CKG61H-F376YNY4Q-ba9ae2981f). You are also free to use any video or image that you please.
+* Tell Kyle which choice you are selecting for the final and plan of execution. More the share the better feedback you can get. Sketches are encouraged.
+
 
 ###Week 13: Libraries
 
