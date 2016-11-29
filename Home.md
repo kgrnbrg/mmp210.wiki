@@ -394,6 +394,8 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 
 * [Image](https://owenroberts.github.io/mmp210/week12/)
 
+* [Enabling WebGL](http://superuser.com/questions/836832/how-can-i-enable-webgl-in-my-browser)
+
 **DShiff Videos**
 
 * [This playlist about video and pixels](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
