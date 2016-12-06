@@ -390,56 +390,61 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 
 ###Week 12: Image
 
-**Slides**
+**Class Slides**
 
 * [Image](https://owenroberts.github.io/mmp210/week12/)
 
-* [Enabling WebGL](http://superuser.com/questions/836832/how-can-i-enable-webgl-in-my-browser)
 
-* [keyCode](http://help.adobe.com/en_US/AS2LCR/Flash_10.0/help.html?content=00000520.html)
+**DShiff**
 
-**DShiff Videos**
+* [Videos and Pixels](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
 
-* [This playlist about video and pixels](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+**THE FINAL ASSIGNMENT**
 
-**The Final**
+* [Final assignment](https://docs.google.com/a/nyu.edu/document/d/1kdbVd-e67oAYzdS4HB6xaMQDLrkAVLutrLdHWaCfyDA/edit?usp=sharing)
 
-* [The Assignment](https://docs.google.com/document/d/1kdbVd-e67oAYzdS4HB6xaMQDLrkAVLutrLdHWaCfyDA/edit?usp=sharing)
+**Homework**
 
-**InClass Exercise/Homework**
-
-* Based off of the material from today's slides what can you do with this [image](https://slack-files.com/T25CKG61H-F37TR8AJW-86b19101af) or [video](https://slack-files.com/T25CKG61H-F376YNY4Q-ba9ae2981f). You are also free to use any video or image that you please.
-* Tell Kyle which choice you are selecting for the final and plan of execution. More the share the better feedback you can get. Sketches are encouraged.
+* Using the material from this class, what can you do with this [picture](https://slack-files.com/T25CKG61H-F37TR8AJW-86b19101af)? Or this [video](https://slack-files.com/T25CKG61H-F376YNY4Q-ba9ae2981f)?
 
 
 ###Week 13: Libraries
 
-* p5.play
-* API
-* Audio
+**Class Slides**
+
+* [Are here!](https://docs.google.com/presentation/d/1wxkKHbOFE8eZVgEZBiVWdQVL4B_pQBh1hVxlwB9Lq6M/edit?usp=sharing)
+
+**Class Examples**
+
+* [Weather Data](https://alpha.editor.p5js.org/kgrnbrg/sketches/SJHA437Qg)
+* [Animation](https://github.com/kgrnbrg/mmp210/tree/master/Week%2013)
+
+
+**References**
+
+* [Working with Data](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+* [Loading JSON](https://p5js.org/reference/#/p5/loadJSON)
+* [APIs](github.com/toddmotto/public-apis)
+
+**Interesting Readings**
+
+* [Jer Thorp - Art and The API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
+* [A computer program used for bail and sentencing decisions was labeled biased against blacks. It's actually not that clear.](https://www.washingtonpost.com/news/monkey-cage/wp/2016/10/17/can-an-algorithm-be-racist-our-analysis-is-more-cautious-than-propublicas/?utm_term=.8cd455dd04c2)
+
+**Homework**
+
+* Work on your finals!!
+
+**Shows**
+
+* [Big Screens](https://tisch.nyu.edu/itp/events/fall-2016/big-screens-2016)
+* [NIME](https://tisch.nyu.edu/itp/events/fall-2016/nime-2016)
+
 
 ###Week 14: Review
 
 ###Week 15: Final presentations
-<!--
-Final requirements:
-The final project is making an interactive design
-Choose a new theme to inform design choices, like shape, color and pattern
 
-*  Designs can be abstract, represtational or combination
-* Each program must use:
- * variables
- * if ... else logic statement
- * at least one for loop
- * at least one defined function
- * shape and color functions
- * user input
- * animation
- * image
-* User input can be mouse, keyboard, HTML elements, or a combination 
-* [p5 examples for inspiration](https://p5js.org/gallery/)
-
--->
 ## Tools
 * [p5.js](http://p5js.org)
 * [p5.js on GitHub](https://github.com/processing/p5.js)
