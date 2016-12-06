@@ -425,7 +425,7 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 
 * [Working with Data](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
 * [Loading JSON](https://p5js.org/reference/#/p5/loadJSON)
-* [APIs](github.com/toddmotto/public-apis)
+* [APIs](https://github.com/toddmotto/public-apis)
 * [p5.play lib](http://p5play.molleindustria.org/)
 
 **Interesting Readings**
