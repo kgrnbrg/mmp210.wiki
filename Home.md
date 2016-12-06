@@ -413,6 +413,7 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 **Class Slides**
 
 * [Are here!](https://docs.google.com/presentation/d/1wxkKHbOFE8eZVgEZBiVWdQVL4B_pQBh1hVxlwB9Lq6M/edit?usp=sharing)
+* [p5.play](https://owenroberts.github.io/mmp210/week13/)
 
 **Class Examples**
 
@@ -425,6 +426,7 @@ Mechanical Reproduction ](http://www.berk-edu.com/VisualStudies/readingList/06b_
 * [Working with Data](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
 * [Loading JSON](https://p5js.org/reference/#/p5/loadJSON)
 * [APIs](github.com/toddmotto/public-apis)
+* [p5.play lib](http://p5play.molleindustria.org/)
 
 **Interesting Readings**
 
